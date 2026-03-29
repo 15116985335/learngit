@@ -3,3 +3,4 @@
 修改，版本号为1.3
 修改，版本v1.4
 Creating a new branch is quick
+使用vim打开文档，i编辑模式，esc退出编辑，：wq
